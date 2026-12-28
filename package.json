@@ -1,5 +1,6 @@
 {
 	"name": "website-db",
+	"version": "0.0.1",
 	"description": "Cloudflare's native serverless SQL database.",
 	"cloudflare": {
 		"label": "Worker + D1 Database",
@@ -19,7 +20,7 @@
 		"@types/node": "^25.0.2",
 		"drizzle-kit": "^0.31.8",
 		"typescript": "5.9.3",
-		"wrangler": "4.51.0"
+		"wrangler": "4.173.1"
 	},
 	"private": true,
 	"scripts": {
@@ -35,6 +36,6 @@
 	},
 	"dependencies": {
 		"dotenv": "^17.2.3",
-		"drizzle-orm": "^0.45.1"
+		"drizzle-orm": "^0.45.2"
 	}
 }
